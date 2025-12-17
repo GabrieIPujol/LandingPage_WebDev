@@ -1,26 +1,26 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     color: rgba(255, 255, 255, 0.9);
 }
 
-body{
+body {
     background-color: #06050C;
 }
 
-p{
+p {
     color: rgba(255, 255, 255, 0.75);
     font-size: 16px;
     line-height: 24px;
 }
 
-button:hover{
+button:hover {
     transition: all .3s;
     transform: translateY(-2px);
 }
 
-.containerFlex{
+.containerFlex {
     display: flex;
     width: 1500px;
     max-width: 90%;
@@ -28,7 +28,7 @@ button:hover{
     align-items: center;
 }
 
-#bannerInicial{
+#bannerInicial {
     background-image: url(/assets/img/background.png);
     background-size: cover;
     background-position: center;
@@ -39,44 +39,44 @@ button:hover{
     justify-content: center;
 }
 
-.containerInicial{
+.containerInicial {
     gap: 3%;
 }
 
-.containerInicialEsquerda{
+.containerInicialEsquerda {
     width: 49%;
 }
 
-.containerInicialDireita{
+.containerInicialDireita {
     width: 48%;
 }
 
-.containerInicialBotoes{
+.containerInicialBotoes {
     display: flex;
     gap: 20px;
     margin-top: 20px;
 }
 
-.logo{
+.logo {
     width: 100px;
     opacity: .8;
     transition: all .3s;
 }
 
-.logo:hover{
+.logo:hover {
     opacity: 1;
     transform: scale(1.05);
 }
 
-.logo img{
+.logo img {
     width: 100%;
 }
 
-.containerInicialEsquerda h1{
+.containerInicialEsquerda h1 {
     font-size: 7.1vw;
 }
 
-.containerInicialEsquerda h2{
+.containerInicialEsquerda h2 {
     font-size: 1.4vw;
     letter-spacing: .4vw;
     font-weight: 400;
@@ -84,13 +84,13 @@ button:hover{
     margin-bottom: 12px;
 }
 
-.containerInicialEsquerda p{
+.containerInicialEsquerda p {
     font-size: 18px;
     line-height: 28px;
 }
 
-.btnPrimario{
-    background: linear-gradient(130deg, #A003FF, #390CFF);  
+.btnPrimario {
+    background: linear-gradient(130deg, #A003FF, #390CFF);
     padding: 20px 40px;
     font-family: "Inter", sans-serif;
     font-size: 16px;
@@ -100,11 +100,11 @@ button:hover{
     border-radius: 20px;
 }
 
-.btnSeta img{
+.btnSeta img {
     width: 40px;
 }
 
-.btnSecundario{
+.btnSecundario {
     background-color: rgba(255, 255, 255, 0.2);
     width: 58px;
     height: 58px;
@@ -112,31 +112,31 @@ button:hover{
     border: none;
 }
 
-.btnSecundario:hover{
+.btnSecundario:hover {
     background-color: rgba(255, 255, 255, 0.3);
     cursor: pointer;
     transition: all .3s;
     transform: translateY(-2px);
 }
 
-.containerInicialDireita iframe{
+.containerInicialDireita iframe {
     width: 100%;
     aspect-ratio: 16/9;
     border: none;
     border-radius: 32px;
 }
 
-.beneficios{
+.beneficios {
     padding: 0px 0px 120px;
 }
 
-.containerBeneficios{
+.containerBeneficios {
     flex-wrap: wrap;
     gap: 2%;
     justify-content: center;
 }
 
-.containerBeneficios h2{
+.containerBeneficios h2 {
     width: 100%;
     text-align: center;
     font-size: 4.3vw;
@@ -144,75 +144,216 @@ button:hover{
     padding-top: 80px;
 }
 
-.cards{
+.cards {
     width: 31%;
-    background: linear-gradient(130deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04));
+    background: linear-gradient(130deg, #1E1E24, #101016);
     padding: 28px 32px;
     border-radius: 32px;
     margin-bottom: 2%;
     border: 2px solid rgba(255, 255, 255, 0.15);
     border-right: 0;
     border-bottom: 0;
+    animation: stopTop;
+    animation-timeline: view();
 }
 
-.cards h3{
+@keyframes stopTop{
+    
+    to{
+        position: sticky;
+        top: 200px;
+    }
+
+    from{
+        position: sticky;
+        top: 100px;  
+    }
+}
+
+.cards h3 {
     font-size: 32px;
     margin-top: -8px;
 }
 
-.iconeAnimado{
+.iconeAnimado {
     width: max-content;
     margin-left: auto;
 }
 
-.faixa{
-    background: linear-gradient(130deg, #A003FF, #390CFF);
+.faixa {
     padding: 40px 0px;
 }
 
-.containerFaixa{
+#faixaTransform {
+    background: linear-gradient(130deg, #A003FF, #390CFF);
+    animation: faixaTransform;
+    animation-timeline: view();
+}
+
+@keyframes faixaTransform {
+    0% {
+        filter: blur(2px);
+    }
+
+    10% {
+        filter: blur(1px);
+    }
+
+    40% {
+        filter: blur(0.5px);
+    }
+
+    50% {
+        filter: blur(0px);
+    }
+
+    60% {
+        filter: blur(0.5px);
+    }
+
+    90% {
+        filter: blur(1px);
+    }
+
+    100% {
+        filter: blur(2px);
+    }
+}
+
+#textAnimation {
+    white-space: nowrap;
+    animation: textAnimation;
+    animation-timeline: view();
+    margin-left: -2100px;
+}
+
+@keyframes textAnimation {
+    0% {
+        margin-left: -90%;
+    }
+
+    5% {
+        margin-left: -80%;
+    }
+
+    15% {
+        margin-left: -70%;
+    }
+
+    20% {
+        margin-left: -60%;
+    }
+
+    25% {
+        margin-left: -50%;
+    }
+
+    30% {
+        margin-left: -40%;
+    }
+
+    35% {
+        margin-left: -30%;
+    }
+
+    40% {
+        margin-left: -20%;
+    }
+
+    45% {
+        margin-left: -10%;
+    }
+
+    50% {
+        margin-left: 0%;
+    }
+
+    55% {
+        margin-left: 10%;
+    }
+
+    60% {
+        margin-left: 20%;
+    }
+
+    65% {
+        margin-left: 30%;
+    }
+
+    70% {
+        margin-left: 40%;
+    }
+
+    75% {
+        margin-left: 50%;
+    }
+
+    80% {
+        margin-left: 60%;
+    }
+
+    85% {
+        margin-left: 70%;
+    }
+
+    90% {
+        margin-left: 80%;
+    }
+
+    95% {
+        margin-left: 90%;
+    }
+
+    100% {
+        margin-left: 100%;
+    }
+}
+
+.containerFaixa {
     flex-direction: column;
     align-items: start;
 }
 
-.containerFaixa h2{
-    font-size: 4.3vw;
+.containerFaixa h2 {
+    font-size: 3.6vw;
 }
 
-.adquirir{
+.adquirir {
     padding: 160px 0px;
+    margin-bottom: 60px;
     gap: 12%;
 }
 
-.containerAdquirir{
+.containerAdquirir {
     align-items: start;
     position: relative;
+    margin-bottom: 220px;
 }
 
-.containerAdquirirEsquerda{
+.containerAdquirirEsquerda {
     position: sticky;
     top: 20vh;
 }
 
-.containerAdquirirEsquerda h2{
+.containerAdquirirEsquerda h2 {
     font-size: 4.3vw;
 }
 
-.containerAdquirirEsquerda p{
+.containerAdquirirEsquerda p {
     padding: 20px 0px 40px;
     padding-right: 80px;
 }
 
-.containerAdquirirDireita .cards{
+.containerAdquirirDireita .cards {
     width: 100%;
-    margin-bottom: 40px;
+    margin-bottom: 80px;
 }
 
-.containerAdquirirDireita .cards h3{
+.containerAdquirirDireita .cards h3 {
     padding-bottom: 4px;
 }
 
-.iconeAnimadoAdquirir{
+.iconeAnimadoAdquirir {
     width: max-content;
     margin-left: auto;
     background: linear-gradient(130deg, #A003FF, #390CFF);
@@ -220,83 +361,91 @@ button:hover{
     border-radius: 18px;
 }
 
-@media screen and (max-width: 1140px){
-    #bannerInicial{
+@media screen and (max-width: 1140px) {
+    #bannerInicial {
         height: auto;
         padding: 120px 0px;
     }
 
-    .containerInicial{
+    .containerInicial {
         flex-direction: column;
     }
 
-    .containerInicialEsquerda{
+    .containerInicialEsquerda {
         width: 100%;
     }
 
-    .containerInicialDireita{
+    .containerInicialDireita {
         width: 100%;
         margin-top: 40px;
     }
 
-    .containerInicialEsquerda h1{
+    .containerInicialEsquerda h1 {
         font-size: 16vw;
         padding-top: 20px;
     }
 
-    .containerInicialEsquerda h2{
+    .containerInicialEsquerda h2 {
         margin-top: 4px;
         font-size: 3vw;
         letter-spacing: 1.2vw;
     }
 
-    .containerInicialBotoes{
+    .containerInicialBotoes {
         padding-bottom: 60px;
     }
 
-    .containerBeneficios{
+    .containerBeneficios {
         justify-content: space-between;
     }
 
-    .containerBeneficios h2{
+    .containerBeneficios h2 {
         font-size: 8vw;
     }
 
-    .containerBeneficios .cards{
+    .containerBeneficios .cards {
         width: 48%;
         margin-bottom: 4%;
         height: 212px;
     }
 
-    .containerAdquirir{
+    .containerAdquirir {
         flex-direction: column;
     }
 
-    .containerAdquirirEsquerda{
+    .containerAdquirirEsquerda {
         position: relative;
         top: auto;
         padding-bottom: 60px;
     }
 
-    .containerAdquirirEsquerda h2{
+    .containerAdquirirEsquerda h2 {
         font-size: 8vw;
+    }
+
+    .containerFaixa p{
+    font-size: 2.8vw;
     }
 }
 
-@media screen and (max-width: 648px){
-    .btnSeta{
+@media screen and (max-width: 648px) {
+    .btnSeta {
         display: none;
     }
 
-    .btnPrimario{
+    .btnPrimario {
         width: 100%;
     }
 
-    .containerBeneficios .cards{
+    .containerBeneficios .cards {
         width: 100%;
     }
 
-    .adquirir{
-        padding: 80px 0px ;
+    .adquirir {
+        padding: 80px 0px;
+    }
+
+    .containerFaixa p{
+        font-size: 2.8vw;
     }
 }
